@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BlazorBasePath.Client/BlazorBasePath.Client.csproj" />
+  <Project Path="BlazorBasePath/BlazorBasePath.csproj" />
+</Solution>
